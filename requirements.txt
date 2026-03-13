@@ -1,0 +1,8 @@
+twscrape
+twikit
+playwright
+httpx
+anthropic
+gspread
+google-auth
+python-dotenv
